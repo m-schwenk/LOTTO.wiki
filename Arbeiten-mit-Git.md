@@ -24,7 +24,6 @@ Einmalig:
 * Checkout https://github.com/m-schwenk/LOTTO
 	
 Täglich:  
-1. 
 1. GitHub GUI Client starten  
 2. sync  
 3. Programmieren/Tippen/Schreiben ("Arbeiten")  
