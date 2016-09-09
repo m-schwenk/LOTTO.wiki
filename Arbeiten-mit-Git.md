@@ -18,7 +18,7 @@ Kombination aus pull und push.
 Einmalig:  
 * VBox Netzwerk auf bridged setzen
 * Installation Git Tools https://git-scm.com/download/win
-* Installation Git Credential Manager https://github.com/Microsoft/Git-Credential-Manager-for-Windows/releases/tag/v1.6.1
+* Installation Git Credential Manager https://github.com/Microsoft/Git-Credential-Manager-for-Windows/releases/download/v1.6.1/GCMW-1.6.1.exe
 * Installation Git Client https://desktop.github.com/
 * Konfiguration des WBS Proxy auf Kommandozeile git config --global http.proxy 10.140.xx.10:3128
 * Checkout https://github.com/m-schwenk/LOTTO
