@@ -27,9 +27,9 @@ Einmalig:
 	
 Täglich:  
 1. GitHub GUI Client starten  
-2. sync um den aktuellen Stand vom Server zu holen
-3. Programmieren/Tippen/Schreiben ("Arbeiten") 
-4. Speichern und bearbeiten der Projektdateien erfolgt direkt in dem beim Checkout gewählten Zielordner.
-4. commit nach Fertigstellung einer Teilaufgabe (Funktion geschrieben, Bugfix, etc.)
+2. sync um den aktuellen Stand vom Server zu holen  
+3. Programmieren/Tippen/Schreiben ("Arbeiten")  
+4. Speichern und bearbeiten der Projektdateien erfolgt direkt in dem beim Checkout gewählten Zielordner  
+4. commit nach Fertigstellung einer Teilaufgabe (Funktion geschrieben, Bugfix, etc.)  
 5. Wenn mehr Änderungen vorzunehmen sind zurück zu Punkt 3  
-6. sync nach Bedarf und Belieben, mindestens am Tagesende falls commits vorhanden
+6. sync nach Bedarf und Belieben, mindestens am Tagesende falls commits vorhanden  
