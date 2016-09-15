@@ -20,7 +20,7 @@ Einmalig:
 * Falls noch nicht geschehen einen Ordner auf dem Host mit Schreibrechten über 'Gemeinsame Ordner' im VBox Gast bereitstellen
 * Installation Git Tools https://git-scm.com/download/win
 * Installation Git Credential Manager https://github.com/Microsoft/Git-Credential-Manager-for-Windows/releases/download/v1.6.1/GCMW-1.6.1.exe
-* Installation Github Client https://desktop.github.com/
+* Installation Github Client https://github-windows.s3.amazonaws.com/GitHubSetup.exe
 * Konfiguration des WBS Proxy auf Kommandozeile git config --global http.proxy 10.140.xx.10:3128
 * Checkout https://github.com/m-schwenk/LOTTO
   * Im Github Client die '+' Schaltfläche oben links anklicken, dann auf Clone und als Ziel den unter Netzwerk\VBOXSRV\ freigegebenen Ordner wählen. 
